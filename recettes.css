@@ -1,0 +1,35 @@
+body {
+    background-color:lightpink;
+}
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color:deeppink;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2 {
+    text-align: center;
+    color:hotpink;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+}
+#important {
+    text-align: center;
+    color:deeppink;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+}
+p {
+    font-size: 30px;
+    text-align: center;
+    color:mediumvioletred;
+}
+button {
+    display: block;
+    margin: 0 auto;
+    font-size: 30px;
+    background-color:deeppink;
+    color:white;
+    border-radius: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
